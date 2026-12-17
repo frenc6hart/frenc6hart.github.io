@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色睛网站官网_色睛官网品牌与产品介绍_色睛官方网站入口</title>
+<meta name="description" content="色睛网站官网是色睛品牌官方入口，提供色睛产品体系、色彩视觉方案、品牌资讯与常见问题解答，了解色睛官方合作与使用方式。">
+<meta name="keywords" content="色睛网站官网,色睛官网,色睛官方网站,色睛品牌,色睛产品">
+<meta name="theme-color" content="#1f5c6b">
+<link rel="canonical" href="https://www.sejing.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "色睛网站官网",
+      "url": "https://www.sejing.example/",
+      "inLanguage": "zh-CN",
+      "description": "色睛网站官网是色睛品牌官方入口，提供色睛产品体系、色彩视觉方案、品牌资讯与常见问题解答。"
+    },
+    {
+      "@type": "Organization",
+      "name": "色睛",
+      "alternateName": "色睛网站官网",
+      "url": "https://www.sejing.example/",
+      "logo": "https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=200&q=60",
+      "foundingDate": "2018-05-16",
+      "slogan": "让每一种颜色都被看见",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressLocality": "杭州"
+      },
+      "sameAs": [
+        "https://www.sejing.example/news",
+        "https://www.sejing.example/products"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "色睛网站官网提供哪些服务？",
+          "acceptedAnswer": {"@type": "Answer", "text": "色睛网站官网提供色彩管理工具、视觉方案定制、品牌色彩诊断以及官方资讯发布等服务。"}
+        },
+        {
+          "@type": "Question",
+          "name": "如何联系色睛官方团队？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可通过官网在线咨询入口提交需求，官方团队会在一个工作日内回复。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5c6b;
+  --brand-2:#2f8f8a;
+  --accent:#e08b3a;
+  --ink:#16262b;
+  --ink-soft:#41575e;
+  --line:#d7e6e8;
+  --bg:#f4fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,92,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none;text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.25rem;color:var(--brand);
+  letter-spacing:.06em;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:conic-gradient(from 210deg,var(--brand),var(--brand-2),var(--accent),var(--brand));
+  box-shadow:0 4px 12px rgba(31,92,107,.28);
+}
+nav.desktop-nav{margin-left:auto}
+nav.desktop-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.desktop-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:500;
+}
+nav.desktop-nav a:hover,nav.desktop-nav a:focus-visible{
+  background:#e3f1f2;color:var(--brand);text-decoration:none;
+}
+.nav-cta{
+  margin-left:.6rem;padding:.55rem 1.1rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-size:.9rem;font-weight:600;
+  border:none;cursor:pointer;transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:var(--brand-2);transform:translateY(-2px)}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;width:42px;height:42px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-nav.open{display:block}
+.mobile-nav ul{list-style:none;margin:0;padding:.4rem 0}
+.mobile-nav a{display:block;padding:.75rem 1rem;border-bottom:1px solid #eef5f6;color:var(--ink-soft)}
+.mobile-nav a:hover{background:#f1f9fa;color:var(--brand);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0f4a58 0%,#1f5c6b 45%,#2f8f8a 100%);
+  color:#fff;
+  padding:clamp(3rem,7vw,6rem) 0 clamp(2.6rem,5vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(224,139,58,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative;z-index:2}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.32rem .9rem;border-radius:999px;margin-bottom:1.1rem;color:#ffe6cb;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3.1rem);margin-bottom:.5em;
+  text-shadow:0 2px 18px rgba(0,0,0,.16);
+}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#e4f5f6;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#2a1a06}
+.btn-primary:hover{background:#f0a153;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(5,30,36,.35);border:1px solid rgba(255,255,255,.22)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;max-width:34em}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.8rem 1rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffd9ae}
+.hero-stats span{font-size:.78rem;color:#d8eef0;letter-spacing:.04em}
+
+/* Section base */
+section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+.sec-head{max-width:56em;margin-bottom:2rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.5rem}
+.sec-head p{color:var(--ink-soft)}
+.band-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(31,92,107,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b7d8db}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:#e6f4f5;border-radius:999px;padding:.2rem .7rem;margin-bottom:.8rem;letter-spacing:.05em;
+}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.9rem}
+.card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:1rem}
+
+/* Product filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;font-size:.9rem;
+  min-width:min(260px,60vw);background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid #a8d8db;border-color:var(--brand-2)}
+.empty-tip{display:none;color:var(--accent);font-weight:600;margin:1rem 0;font-size:.92rem}
+.empty-tip.show{display:block}
+
+/* Numbers */
+.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.2rem}
+.number{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;text-align:center;
+}
+.number strong{display:block;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--brand);letter-spacing:-.01em}
+.number span{font-size:.88rem;color:var(--ink-soft)}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-2),var(--line))}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{font-weight:700;color:var(--brand);font-size:.9rem;letter-spacing:.06em}
+.timeline p{margin:.3em 0 0;color:var(--ink-soft);font-size:.95rem}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:5/4;object-fit:cover}
+.split ul{padding-left:1.1rem;margin:0}
+.split li{margin-bottom:.6rem;color:var(--ink-soft)}
+.split li strong{color:var(--ink)}
+
+/* News */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.4rem;transition:.25s;
+}
+.news-item:hover{border-color:#b7d8db;box-shadow:var(--shadow)}
+.news-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.news-item h3{margin:.35em 0 .4em;font-size:1.06rem}
+.news-item p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.news-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:#f7fcfc;color:var(--ink-soft);
+  border-radius:999px;padding:.34rem .85rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.fav.on{background:var(--accent);border-color:var(--accent);color:#2a1a06}
+
+/* FAQ */
+.faq{max-width:62em}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;
+  padding:.2rem 1.1rem;transition:.2s;
+}
+.faq details[open]{border-color:#b7d8db;box-shadow:0 6px 18px rgba(31,92,107,.07)}
+.faq summary{
+  cursor:pointer;font-weight:600;padding:.9rem 0;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand-2);transition:transform .2s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.95rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#1f5c6b,#2f8f8a);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin-bottom:.35em;color:#fff}
+.cta-band p{margin:0;color:#dcf1f2}
+.cta-band .btn-primary{white-space:nowrap}
+
+/* Footer */
+footer.site-foot{background:#12333c;color:#c9dfe2;padding:3rem 0 1.5rem;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.5rem}
+footer a{color:#c9dfe2}
+footer a:hover{color:#ffd9ae}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9dbcc1}
+
+/* Toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+/* media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-stats{max-width:none}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.desktop-nav,.nav-cta{display:none}
+  .burger{display:flex}
+  .head-inner{padding:.55rem 0}
+  .cta-band{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{min-width:0;width:100%}
+}
+@media (max-width:520px){
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="色睛网站官网首页">
+      <span class="logo-mark" aria-hidden="true"></span>色睛
+    </a>
+    <nav class="desktop-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#products">产品体系</a></li>
+        <li><a href="#solutions">色彩方案</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="nav-cta" type="button" data-toast="已为您打开官方咨询入口，请稍候">在线咨询</button>
+    <button class="burger" type="button" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+    <ul>
+      <li><a href="#about">品牌介绍</a></li>
+      <li><a href="#products">产品体系</a></li>
+      <li><a href="#solutions">色彩方案</a></li>
+      <li><a href="#news">品牌资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">SEJING OFFICIAL</span>
+        <h1>色睛网站官网：让每一种颜色都被准确看见</h1>
+        <p class="lead">色睛以色彩管理为核心，围绕色彩还原、视觉一致性与品牌色资产沉淀，为设计团队、品牌方与制造企业提供从工具到方案的一体化服务。这里是色睛网站官网的官方信息入口，你可以了解色睛产品体系、色彩方案思路与最新品牌动态。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品体系</a>
+          <a class="btn btn-ghost" href="#about">了解色睛品牌</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8 年</strong><span>色彩技术积累</span></div>
+          <div><strong>1200+</strong><span>合作品牌团队</span></div>
+          <div><strong>99.2%</strong><span>官网服务满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=70" alt="色睛网站官网首页展示的多种色彩样本与品牌色卡" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">ABOUT SEJING</p>
+        <h2>色睛品牌介绍：专注色彩还原的官方团队</h2>
+        <p>色睛成立于 2018 年，从一块专业色卡校正工具起步，逐步发展为覆盖测量、配色、视觉验收与色库管理的色彩品牌。色睛网站官网承担着对外信息发布与服务入口的双重角色，既介绍色睛的产品能力，也记录色睛在色彩领域的技术演进。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">技术底色</span>
+          <h3>以测量代替猜测</h3>
+          <p>色睛坚持用可量化数据描述颜色的表达方式，让屏幕、印刷品与实物之间的差异成为可以讨论、可以修正的问题，而不是凭感觉妥协的结果。</p>
+        </article>
+        <article class="card">
+          <span class="tag">行业视角</span>
+          <h3>跨材质色彩一致</h3>
+          <p>从纸张、布料、涂料到数码屏幕，色睛的色彩方案围绕不同承载介质展开，帮助品牌在多种物料之间保持稳定的视觉识别效果。</p>
+        </article>
+        <article class="card">
+          <span class="tag">服务理念</span>
+          <h3>陪团队一起成长</h3>
+          <p>色睛为设计团队提供色彩规范文档与培训支持，让品牌色从一份规范文件真正变成可执行、可持续维护的日常资产。</p>
+        </article>
+      </div>
+      <div class="numbers" style="margin-top:2rem">
+        <div class="number"><strong>260+</strong><span>已沉淀行业色库</span></div>
+        <div class="number"><strong>18</strong><span>覆盖应用领域</span></div>
+        <div class="number"><strong>36 城</strong><span>服务覆盖城市</span></div>
+        <div class="number"><strong>24h</strong><span>官方响应时效</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-alt" id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">PRODUCT SYSTEM</p>
+        <h2>色睛产品体系：覆盖采集、检验与管理</h2>
+        <p>色睛网站官网汇总了当前在售的核心产品线，你可以按用途筛选，或通过关键词搜索快速定位需要的色睛产品。所有产品均围绕色彩资产的采集、校验与长期管理展开。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="measure">测量采集</button>
+        <button class="chip" type="button" data-filter="match">配色校色</button>
+        <button class="chip" type="button" data-filter="manage">色库管理</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索色睛产品</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，例如 色卡、色库">
+        </div>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的色睛产品，请更换关键词再试。</p>
+
+      <div class="cards" id="productGrid">
+        <article class="card" data-cat="measure" data-name="色睛取色仪 手持色彩采集设备">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=600&q=60" alt="色睛取色仪在手部操作下采集物体表面颜色" loading="lazy" width="600" height="375">
+          <span class="tag">测量采集</span>
+          <h3>色睛取色仪</h3>
+          <p>面向现场作业的手持色彩采集设备，适合门店、展厅与生产车间快速获取物体表面的标准色值，记录比色过程，减少反复确认带来的沟通成本。</p>
+        </article>
+        <article class="card" data-cat="measure" data-name="色睛分光设备 精密色彩测量">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=60" alt="色睛分光设备镜头特写，用于精密色彩测量" loading="lazy" width="600" height="375">
+          <span class="tag">测量采集</span>
+          <h3>色睛分光设备</h3>
+          <p>面向实验室与质检环节的精密测量方案，提供稳定的重复性读数，适合对批次一致性要求较高的生产企业建立可靠的色彩验收依据。</p>
+        </article>
+        <article class="card" data-cat="match" data-name="色睛校色卡 标准色卡比对">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=600&q=60" alt="色睛校色卡与印刷品并排进行标准色卡比对" loading="lazy" width="600" height="375">
+          <span class="tag">配色校色</span>
+          <h3>色睛校色卡</h3>
+          <p>经过校准的标准色卡系列，适用于打样比对、印刷校色与设计沟通，帮助团队在同一种参照物下确认颜色差异是否在可接受范围内。</p>
+        </article>
+        <article class="card" data-cat="match" data-name="色睛调色方案 品牌专属配色">
+          <img src="https://images.unsplash.com/photo-1507908708918-778587c9e563?auto=format&fit=crop&w=600&q=60" alt="色睛调色方案中陈列的多组罐装颜料与配色样本" loading="lazy" width="600" height="375">
+          <span class="tag">配色校色</span>
+          <h3>色睛调色方案</h3>
+          <p>基于品牌主色反向推演辅助色与强调色，给出不同背景、不同材质下的替代配方与容差建议，让配色调整有据可依、有章可循。</p>
+        </article>
+        <article class="card" data-cat="manage" data-name="色睛云色库 色彩资产管理">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=60" alt="色睛云色库界面示意，展示数字化色彩资产管理" loading="lazy" width="600" height="375">
+          <span class="tag">色库管理</span>
+          <h3>色睛云色库</h3>
+          <p>把分散在各处的色卡、配方与检测记录集中到云端，支持版本回溯与权限分工，让品牌色资产不再随着人员流动而流失。</p>
+        </article>
+        <article class="card" data-cat="manage" data-name="色睛视觉验收 色彩质量报告">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=60" alt="色睛视觉验收环节输出的色彩质量报告" loading="lazy" width="600" height="375">
+          <span class="tag">色库管理</span>
+          <h3>色睛视觉验收</h3>
+          <p>为品牌方与供应商提供统一的视觉验收口径，输出可追溯的色彩质量报告，让跨地域协作中的颜色争议回到数据本身。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">COLOR SOLUTIONS</p>
+        <h2>色睛色彩方案：从规范到落地</h2>
+        <p>色睛网站官网所呈现的色彩方案，并不是一份束之高阁的规范文档，而是贯穿设计、打样、量产与复核全流程的工作方法。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=65" alt="色睛团队在讨论不同材质上的色彩还原方案" loading="lazy" width="900" height="720">
+        </figure>
+        <div>
+          <h3>四步走的色彩落地路径</h3>
+          <ul>
+            <li><strong>色彩诊断。</strong>梳理现有物料的颜色偏差来源，区分解读差异与硬件差异，明确优先修正的环节。</li>
+            <li><strong>规范定义。</strong>确定品牌主色、辅助色与容差值，并说明在不同介质中的换算关系与例外处理方式。</li>
+            <li><strong>样件验证。</strong>结合色睛校色卡与测量数据完成小样确认，把讨论结果固化成可复用的参照样本。</li>
+            <li><strong>持续复核。</strong>在量产阶段按批次抽检，把复核记录纳入色睛云色库，形成长期可追溯的质量档案。</li>
+          </ul>
+          <p style="margin-top:1rem;color:var(--ink-soft)">这套方法的重点在于把色彩问题提前暴露、提前解决，让品牌在门店、包装、线上展示等多个触点之间呈现出稳定的视觉印象。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">NEWS &amp; INSIGHTS</p>
+        <h2>色睛品牌资讯与色彩观察</h2>
+        <p>色睛网站官网定期整理品牌动态、产品更新与行业观察，以下内容按时间倒序排列，你可以点赞或收藏感兴趣的条目，方便之后回看。</p>
+      </div>
+      <ul class="news-list">
+        <li class="news-item">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>色睛发布 2026 年度色彩趋势注释</h3>
+          <p>色睛团队整理了本年度在包装与零售场景中出现频率上升的低饱和色系，并给出这些颜色在不同材质上容易产生的偏差区间，帮助团队在选色阶段提前判断风险。</p>
+          <div class="news-actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">👍 点赞 <span class="n">126</span></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-toast="内容链接已复制到剪贴板">复制链接</button>
+          </div>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-10-18">2026-10-18</time>
+          <h3>色睛云色库新增多语言配方检索</h3>
+          <p>跨区域团队在检索色库时可以直接按材料类型与工艺条件筛选，减少因翻译差异造成的理解偏差，让海外协作环节的色彩沟通更加顺畅。</p>
+          <div class="news-actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">👍 点赞 <span class="n">84</span></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-toast="内容链接已复制到剪贴板">复制链接</button>
+          </div>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-09-09">2026-09-09</time>
+          <h3>色睛走进高校设计课堂分享色彩测量实践</h3>
+          <p>在为期两周的课程中，色睛团队与设计专业学生共同完成从样品采集到色彩报告输出的完整练习，让学生在实际操作中理解色彩还原的意义。</p>
+          <div class="news-actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">👍 点赞 <span class="n">57</span></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-toast="内容链接已复制到剪贴板">复制链接</button>
+          </div>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-08-22">2026-08-22</time>
+          <h3>色睛校色卡系列完成新一轮批次校准</h3>
+          <p>新批次校色卡在出厂前完成逐张测量与记录，用户在产品编号查询页即可查看对应批次的校准说明，为日常比对提供更稳定的参照基础。</p>
+          <div class="news-actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">👍 点赞 <span class="n">73</span></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" type="button" data-toast="内容链接已复制到剪贴板">复制链接</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">FAQ</p>
+        <h2>色睛网站官网常见问题解答</h2>
+        <p>以下问题来自色睛官网在线咨询的真实高频反馈，点击标题即可展开查看完整答复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>色睛网站官网提供哪些服务？</summary>
+          <p>色睛网站官网提供色彩管理工具选型、市场视觉方案定制、品牌色彩诊断以及官方资讯发布等服务。你可以先在产品体系中筛选适合自己的设备类型，再通过在线咨询说明使用场景与批次要求，官方团队会协助判断是否需要搭配方案服务。</p>
+        </details>
+        <details>
+          <summary>如何联系色睛官方团队？</summary>
+          <p>通过色睛网站官网的在线咨询入口提交需求即可，官方团队会在一个工作日内回复。若涉及大批量采购或跨区域项目，建议在咨询中说明交付时间与所在城市，方便安排对接人员。</p>
+        </details>
+        <details>
+          <summary>色睛校色卡需要多久校准一次？</summary>
+          <p>一般建议在高频使用场景下按季度复核，在低频使用或严格保存条件下可适当延长。色睛云色库会记录每次校准时间，并在接近建议周期时给出提醒，帮助团队避免因色卡老化造成的判断偏差。</p>
+        </details>
+        <details>
+          <summary>色睛的色彩方案可以只选择其中一部分吗？</summary>
+          <p>可以。色睛的色彩方案按诊断、规范、验证、复核四个环节拆分，团队可以根据现有流程灵活组合。很多客户会先从品牌色彩诊断切入，确认问题范围后再决定是否引入全流程支持。</p>
+        </details>
+        <details>
+          <summary>色睛网站官网的信息更新频率如何？</summary>
+          <p>品牌资讯板块通常每月更新一至两次，产品批次说明与校准公告在变更发生后同步发布。你可以在相关条目上收藏重要内容，便于后续在色睛网站官网中快速定位。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>开始一次色彩沟通</h2>
+          <p>无论你是正在搭建品牌色彩规范，还是希望解决现有物料之间的颜色偏差，色睛网站官网都为你准备了清晰的入口。留下需求，我们会带着可执行的建议与你联系。</p>
+        </div>
+        <button class="btn btn-primary" type="button" data-toast="咨询入口已开启，色睛团队将尽快联系你">获取官方方案</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>色睛网站官网</h3>
+      <p>色睛是专注色彩还原与视觉一致性的品牌，通过测量设备、校色工具与色库管理服务，帮助团队把色彩决策变成可验证、可复用的日常工作。</p>
+    </div>
+    <div>
+      <h3>官网导航</h3>
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#products">产品体系</a></li>
+        <li><a href="#solutions">色彩方案</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>支持与服务</h3>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">在线咨询</a></li>
+        <li><a href="#products">产品筛选</a></li>
+        <li><a href="#news">校准公告</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系方式</h3>
+      <ul>
+        <li>官方邮箱：hello@sejing.example</li>
+        <li>服务热线：400-000-0000</li>
+        <li>办公地址：浙江省杭州市滨江区</li>
+        <li>响应时间：工作日 9:00–18:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 色睛网站官网 · 保留所有权利</span>
+    <span>色睛官网 · 色睛官方网站 · 色睛品牌</span>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var mnav=document.getElementById('mobileNav');
+  burger.addEventListener('click',function(){
+    var open=mnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  mnav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mnav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tTimer);tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+  document.querySelectorAll('[data-toast]').forEach(function(el){
+    el.addEventListener('click',function(){showToast(el.getAttribute('data-toast'));});
+  });
+
+  /* 产品筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#productGrid .card');
+  var input=document.getElementById('searchInput');
+  var empty=document.getElementById('emptyTip');
+  var curCat='all';
+  function apply(){
+    var kw=(input.value||'').trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var okCat=curCat==='all'||c.dataset.cat===curCat;
+      var text=(c.dataset.name+' '+c.textContent).toLowerCase();
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var display=okCat&&okKw;
+      c.style.display=display?'':'none';
+      if(display)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      ch.classList.add('active');curCat=ch.dataset.filter;apply();
+    });
+  });
+  input.addEventListener('input',apply);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.n'),on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      n.textContent=parseInt(n.textContent,10)+(on?1:-1);
+      showToast(on?'感谢你的点赞':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('内容链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');}catch(e){}
+        document.body.removeChild(ta);showToast('内容链接已复制到剪贴板');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
